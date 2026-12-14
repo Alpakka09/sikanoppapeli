@@ -3,10 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sikanoppapeli yhdellä nopalla</title>
+    <title>Sikanoppapeli</title>
 </head>
 <body>
+    <h1>Sikanoppapeli</h1>
+    <p>Kuka kerää ensimmäisenä 100 pistettä?</p>
     
+    
+    <div id="pelaajiennimet">
+    <h2>Pelaajat</h2>
+    <input type="text" id="nimi" class="nimet"><br>
+    <button id="nappi">+ Lisää pelaaja</button>
+    <ul id="pelaajalista"></ul>
+    </div>
+
+    <div id="pelimuoto">
+    <h2>Valitse pelimuoto</h2><br>
+    <button id="yksinoppa">Yksi noppa</button>
+    <button id="kaksinoppaa">Kaksi noppaa</button><br>
+    </div>
+
+    <button id="aloita">Aloita peli!</button>
+    <p id="tulos"></p>
+
+    <div style="display: none;" id="pelialue">
+    <p id="tilanne"></p>
+    <h3 id="vuoroteksti"></h3>
+    <p id="kierrosteksti">Kierrospisteet: 0</p>
+    <button id="heita">Heitä noppaa</button>
+    <button id="lopeta">Lopeta vuoro</button>
+    <h4>Pistetilanne:</h4>
+    <ul id="pistetilanne"></ul>
+    </div>
 
     <script src="main.js"></script>
 </body>
